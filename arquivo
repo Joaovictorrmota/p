@@ -1,0 +1,53 @@
+/
+├── src/
+│   ├── api/
+│   │   ├── routes/         # Define as rotas da API (ex: /users, /products)
+│   │   │   ├── index.js
+│   │   │   └── users.routes.js
+│   │   ├── controllers/    # A lógica que conecta rotas e serviços (o que fazer quando uma rota é chamada)
+│   │   │   └── users.controller.js
+│   │   ├── services/       # Lógica de negócio (regras, validações complexas)
+│   │   │   └── users.service.js
+│   │   └── models/         # Define a estrutura dos dados (ex: schemas de banco de dados)
+│   │       └── /
+├── public/                 # <-- Apenas para imagens, fontes, etc.
+├── src/
+│   ├── app/                # <-- Suas páginas e layouts ficam aqui
+│   │   ├── globals.css     # Estilos globais
+│   │   ├── layout.tsx      # Layout principal
+│   │   └── page.tsx        # <-- SUA TELA INICIAL
+│   │
+│   ├── components/         # Componentes reutilizáveis (botões, cards)
+│   │
+│   ├── hooks/              # Hooks customizados (ex: useAuth)
+│   │
+│   ├── lib/                # Funções utilitárias (helpers)
+│   │
+│   └── services/           # Lógica para chamar APIs externas
+│
+└── ... (outros arquivos de configuração)
+
+
+
+
+
+│   │
+│   ├── config/             # Arquivos de configuração (banco de dados, variáveis de ambiente)
+│   │   ├── index.js
+│   │   └── database.js
+│   │
+│   ├── jobs/               # Tarefas agendadas ou em background (ex: cron jobs)
+│   │   └── email.worker.js
+│   │
+│   ├── subscribers/        # Lógica para reagir a eventos (ex: usuário criado)
+│   │   └── user.subscriber.js
+│   │
+│   └── app.js              # Ponto de entrada da aplicação, configuração do Express
+│   └── server.js           # Arquivo que inicia o servidor
+│
+├── test/                   # Testes unitários e de integração
+│
+├── .env                    # Variáveis de ambiente
+├── .gitignore
+├── package.json
+└── README.md
